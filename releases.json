@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.11.0",
+      "date": "2026-11-30",
+      "major": false,
+      "updatesFrom": "2.10.0",
+      "notes": {
+        "en": "The Course editor can now make a whole course and its exercises. An admin starts a course from the starter; coordinators shape its modules and lessons, add exercises with code (write, fill in, fix the bug, run, prediction, ordering) with forms, make checks from templates without writing R, and run code right in the editor to see what a student would see and respond to it with one click. R a coordinator writes themselves is read by an admin, as text with what changed, and approved before it can be published. The staff pages are now called Admin. Nothing changes for students, and no course changed.",
+        "nl": "De cursuseditor kan nu een hele cursus en haar oefeningen maken. Een beheerder start een cursus vanuit de startcursus; coördinatoren geven de modules en lessen vorm, voegen met formulieren oefeningen met code toe (schrijven, invullen, de fout herstellen, uitvoeren, voorspelling, volgorde), maken controles uit sjablonen zonder R te schrijven, en voeren code direct in de editor uit om te zien wat een student zou zien en daar met één klik op te reageren. R die een coördinator zelf schrijft wordt door een beheerder gelezen, als tekst met wat er veranderd is, en goedgekeurd voordat het gepubliceerd kan worden. De pagina's voor medewerkers heten nu Admin. Voor studenten verandert er niets, en geen cursus is veranderd."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.11.3",
+        "default-demo": "2026.11.4",
+        "demo-first-look": "2026.11.2",
+        "demo-python": "2026.11.2",
+        "python-dev": "2026.11.3",
+        "python-preview": "2026.11.3",
+        "r-basics": "2026.11.8",
+        "starter-course": "2026.11.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.10.0",
       "date": "2026-11-27",
       "major": false,
