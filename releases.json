@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.12.0",
+      "date": "2026-12-05",
+      "major": false,
+      "updatesFrom": "2.11.0",
+      "notes": {
+        "en": "The Course editor can now make a course's whole world and work faster. A coordinator or admin can give a course a pack of its own (characters, words, datasets from a CSV file, badges), and **saving is immediate**: the lesson and its exercises' examples are checked in the page, each step shows its state, and the whole draft is checked in the background. The Admin bar shows what the server is busy with (a queue with estimates, and \"2nd in line\" for a waiting request).",
+        "nl": "De cursuseditor kan nu de hele wereld van een cursus maken en werkt sneller. Een coördinator of beheerder kan een cursus een eigen pakket geven (personages, woorden, datasets uit een CSV-bestand, badges), en **opslaan gaat direct**: de les en de voorbeelden van de oefeningen worden in de pagina gecontroleerd, elke stap toont zijn toestand en het hele concept wordt op de achtergrond gecontroleerd. De Admin-balk laat zien waar de server mee bezig is (een wachtrij met schattingen, en \"2e in de rij\" voor een wachtend verzoek)."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.11.3",
+        "default-demo": "2026.11.4",
+        "demo-first-look": "2026.11.2",
+        "demo-python": "2026.11.2",
+        "python-dev": "2026.11.3",
+        "python-preview": "2026.11.3",
+        "r-basics": "2026.11.8",
+        "starter-course": "2026.11.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.11.0",
       "date": "2026-11-30",
       "major": false,
