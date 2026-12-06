@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.13.0",
+      "date": "2026-12-06",
+      "major": false,
+      "updatesFrom": "2.12.0",
+      "notes": {
+        "en": "The Course editor is complete for evaluation instruments, and **who may use it is now an admin's decision**. A coordinator edits a course's content, and makes new courses, only with the rights an admin grants (existing coordinators keep editing; creating courses starts at no, with a limit per person). Coordinators can ask for a right with a reason. Course makers get the instrument editor (items, a preview as a real study, studies moved between versions), a Header image page with ready-made prompts, and a new check template for functions students write. Courses no longer shipped are archived instead of left behind. R basics (2026.12.1) changes nothing for students.",
+        "nl": "De cursuseditor is nu compleet voor evaluatie-instrumenten, en **wie hem mag gebruiken beslist nu een beheerder**. Een coördinator bewerkt de inhoud van een cursus, en maakt nieuwe cursussen, alleen met de rechten die een beheerder geeft (bestaande coördinatoren houden het bewerken; cursussen maken begint op nee, met een limiet per persoon). Coördinatoren kunnen met een reden om een recht vragen. Cursusmakers krijgen de instrumenteneditor (items, een voorvertoning als een echte studie, studies verplaatst tussen versies), een pagina Headerafbeelding met kant-en-klare prompts, en een nieuw controlesjabloon voor functies die studenten schrijven. Cursussen die niet meer worden meegeleverd worden gearchiveerd in plaats van achtergelaten. R basics (2026.12.1) verandert niets voor studenten."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.11.3",
+        "default-demo": "2026.11.4",
+        "demo-first-look": "2026.11.2",
+        "demo-python": "2026.11.2",
+        "python-dev": "2026.11.3",
+        "python-preview": "2026.11.3",
+        "r-basics": "2026.12.1",
+        "starter-course": "2026.12.1"
+      },
+      "images": null
+    },
+    {
       "version": "2.12.0",
       "date": "2026-12-05",
       "major": false,
