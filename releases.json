@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.14.0",
+      "date": "2026-12-06",
+      "major": false,
+      "updatesFrom": "2.13.0",
+      "notes": {
+        "en": "The Course editor now covers what a course maker needs beyond the lessons. **Pictures and videos** have a library (a picture is drawn again in your browser before it is sent, so where it was taken is left out; the server refuses any picture that still holds its location), an **Insert a picture or video** button beside every text, and a header picture for the course page. **Files students read themselves** (R data files, CSV, text) are added in the pack with their credits and ticked per level. A lesson has a **details form**, every level has one too, and **More settings** holds the rest of the course file (packages, AI tutor, contact, treatment period with its breaks, capstone, take-away, certificate). The course makers' manual now speaks the screen's own words.",
+        "nl": "De cursuseditor dekt nu wat een cursusmaker naast de lessen nodig heeft. **Afbeeldingen en video's** hebben een bibliotheek (een afbeelding wordt in je browser opnieuw getekend voordat hij wordt verstuurd, zodat de plek waar hij gemaakt is wegblijft; de server weigert elke afbeelding die zijn locatie nog bevat), een knop **Een afbeelding of video invoegen** naast elke tekst en een headerafbeelding voor de cursuspagina. **Bestanden die studenten zelf lezen** (R-databestanden, CSV, tekst) worden in het pakket toegevoegd met hun bronvermelding en per niveau aangevinkt. Een les heeft een **detailsformulier**, elk niveau ook, en **Meer instellingen** bevat de rest van het cursusbestand (pakketten, AI-tutor, contact, behandelperiode met zijn pauzes, eindopdracht, meenemen, certificaat). De handleiding voor cursusmakers spreekt nu de woorden van het scherm zelf."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.11.3",
+        "default-demo": "2026.11.4",
+        "demo-first-look": "2026.11.2",
+        "demo-python": "2026.11.2",
+        "python-dev": "2026.11.3",
+        "python-preview": "2026.11.3",
+        "r-basics": "2026.12.1",
+        "starter-course": "2026.12.1"
+      },
+      "images": null
+    },
+    {
       "version": "2.13.0",
       "date": "2026-12-06",
       "major": false,
