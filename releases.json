@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.15.0",
+      "date": "2026-12-09",
+      "major": false,
+      "updatesFrom": "2.14.0",
+      "notes": {
+        "en": "The course editor now works for **Python courses**: the check templates (including the new \"the function works on inputs the student doesn't see\"), **Try it** and the data panel run Python in the page, and Python has the table and plot helpers R has. A new **Packages** page in the Admin menu shows which R and Python packages this server holds, which of your courses use them, and what exists for the browser. The Admin bar's busy indicator is readable again, and the automatic **theme test**, which had silently stopped judging anything, works again and found and fixed the unstyled controls on the staff pages.",
+        "nl": "De cursuseditor werkt nu voor **Python-cursussen**: de controlesjablonen (ook het nieuwe \"De functie werkt met invoer die de student niet ziet\"), **Probeer het** en het datapaneel draaien Python in de pagina, en Python heeft de tabel- en plotfuncties die R heeft. Een nieuwe pagina **Pakketten** in het Admin-menu laat zien welke R- en Python-pakketten deze server heeft, welke van je cursussen ze gebruiken en wat er voor de browser bestaat. De bezig-aanduiding in de Admin-balk is weer leesbaar, en de automatische **thematest**, die ongemerkt niets meer beoordeelde, werkt weer en vond en repareerde de ongestileerde invoervelden op de beheerpagina's."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.11.3",
+        "default-demo": "2026.11.4",
+        "demo-first-look": "2026.11.2",
+        "demo-python": "2026.11.2",
+        "python-dev": "2026.11.3",
+        "python-preview": "2026.12.1",
+        "r-basics": "2026.12.1",
+        "starter-course": "2026.12.1"
+      },
+      "images": null
+    },
+    {
       "version": "2.14.0",
       "date": "2026-12-06",
       "major": false,
