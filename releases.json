@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.16.0",
+      "date": "2026-12-10",
+      "major": false,
+      "updatesFrom": "2.15.0",
+      "notes": {
+        "en": "**Badges can be built without code**: in the course editor's new **Badges** section a course maker combines conditions (a number or share of exercises, lessons, levels, study days, field trips, own files or reports, of a kind, solved a certain way, in a level, a lesson or an exercise) and sees the rule in words and how many students meet it. Every installation now ships a **base set of packages**, the staff pages' **fields, buttons and labels are one consistent size and in plain words**, DataDose's own texts no longer use the pharmacy course's words (level, lesson, study day, final assignment), and a **button that starts work on the server can no longer be pressed twice**. **On a server the lesson tests' runner now uses all the cores it is given** (an empty setting in `.env` had kept it at one).",
+        "nl": "**Badges zijn te bouwen zonder code**: in de nieuwe sectie **Badges** van de cursuseditor combineert een cursusmaker voorwaarden (een aantal of deel van de oefeningen, lessen, niveaus, studiedagen, veldwerken, eigen bestanden of rapporten, van een soort, op een bepaalde manier opgelost, in een niveau, een les of een oefening) en ziet hij de regel in woorden en hoeveel studenten eraan voldoen. Elke installatie levert nu een **basisset pakketten** mee, de **velden, knoppen en labels** op de beheerpagina's zijn **even groot en in gewone woorden**, de eigen teksten van DataDose gebruiken de woorden van de apothekercursus niet meer (niveau, les, studiedag, eindopdracht), en een **knop die werk op de server start kan niet meer twee keer worden ingedrukt**. **Op een server gebruikt de runner van de lessentests nu alle kernen die hij krijgt** (een lege instelling in `.env` hield hem op één)."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.1",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.2",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.15.0",
       "date": "2026-12-09",
       "major": false,
