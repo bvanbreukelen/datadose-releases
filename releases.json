@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.17.0",
+      "date": "2026-12-13",
+      "major": false,
+      "updatesFrom": "2.16.0",
+      "notes": {
+        "en": "**A package update can no longer break a running course.** R packages now come in **package sets** kept side by side, and a course runs the set its version names. A super admin or an admin tries a new set on one course first (all its lessons and answer keys, in the runner), and switches the course to it only when that passes; cohorts that are running stay on the set they started with. Coordinators can **ask for a package** for their course, and an admin or super admin approves it after seeing what it would bring, file by file with its size and licence; the server then makes the new set from webR's own repository only, each file pinned with a checksum. The same can be done from the server's command line. Nothing changes for students.",
+        "nl": "**Een pakketupdate kan een lopende cursus niet meer breken.** R-pakketten staan nu in **pakketsets** naast elkaar, en een cursus draait de set die zijn versie noemt. Een superbeheerder of beheerder probeert een nieuwe set eerst op één cursus (alle lessen en antwoordsleutels, in de runner) en schakelt de cursus pas over als dat slaagt; cohorten die al lopen blijven op de set waarmee ze begonnen. Coördinatoren kunnen **een pakket aanvragen** voor hun cursus, en een beheerder of superbeheerder keurt dat goed nadat hij ziet wat het meebrengt, bestand voor bestand met grootte en licentie; de server maakt dan de nieuwe set, alleen uit webR's eigen opslagplaats, elk bestand vastgelegd met een controlesom. Hetzelfde kan vanaf de opdrachtregel van de server. Voor studenten verandert er niets."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.1",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.3",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.16.0",
       "date": "2026-12-10",
       "major": false,
