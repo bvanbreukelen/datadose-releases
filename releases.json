@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.17.1",
+      "date": "2026-12-14",
+      "major": false,
+      "updatesFrom": "2.17.0",
+      "notes": {
+        "en": "**The course editor no longer loses what you type while a save is under way, nor a change made while another is being saved.** On a slow connection a page that was drawn again after a save used to throw away the text you were typing, and a second change made before the first was saved could overwrite it. Text typed and not yet committed now stays in its box, with the cursor, and each change is read, made and saved after the one before it. Nothing else changes.",
+        "nl": "**De cursuseditor verliest niet meer wat je typt terwijl er een opslag bezig is, en ook geen wijziging die je maakt terwijl een andere wordt opgeslagen.** Bij een trage verbinding gooide een pagina die na een opslag opnieuw werd getekend de tekst weg die je aan het typen was, en kon een tweede wijziging, gemaakt voordat de eerste was opgeslagen, die overschrijven. Getypte tekst die nog niet is vastgelegd blijft nu in zijn vak staan, met de cursor, en elke wijziging wordt gelezen, gemaakt en opgeslagen na de vorige. Verder verandert er niets."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.1",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.3",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.17.0",
       "date": "2026-12-13",
       "major": false,
