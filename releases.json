@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.18.0",
+      "date": "2026-12-15",
+      "major": false,
+      "updatesFrom": "2.17.1",
+      "notes": {
+        "en": "**The Cookies and storage page now says what is true on this server, and students' own AI keys can be switched off.** The page has a section \"About your account\" made from the server's own settings (no accounts; students without real names; cohorts with students' details; teachers' work email address) and gives every item its real duration. A super admin can switch students' own AI keys off (System, AI services; on by default): the AI companies are then not allowed in the page's security rules at all, and the page leaves out the exception. A student's check-up answers are removed from the browser as soon as the server has confirmed them and at logout, and logging out with unsent answers warns first. The course editor is easier to work in: its problems are in the editor's own words with a list that leads to the field, the save bar sticks under the Admin bar, and \"View lesson\" opens the draft as a student sees it.",
+        "nl": "**De pagina Cookies en opslag zegt nu wat er op deze server waar is, en de eigen AI-sleutels van studenten kunnen worden uitgezet.** De pagina heeft een deel \"Over je account\", gemaakt uit de eigen instellingen van de server (geen accounts; studenten zonder echte naam; cohorten met gegevens van studenten; het e-mailadres van het werk van docenten) en geeft elk onderdeel zijn echte bewaartermijn. Een superbeheerder kan de eigen AI-sleutels van studenten uitzetten (Systeem, AI-diensten; standaard aan): de AI-bedrijven zijn dan helemaal niet toegestaan in de beveiligingsregels van de pagina, en de pagina laat de uitzondering weg. De antwoorden van een student op de check-up verdwijnen uit de browser zodra de server ze heeft bevestigd en bij het uitloggen, en uitloggen met nog niet verstuurde antwoorden waarschuwt eerst. De cursuseditor werkt prettiger: problemen staan in de woorden van de editor met een lijst die naar het veld leidt, de opslagbalk blijft onder de Admin-balk plakken en \"Les bekijken\" opent het concept zoals een student het ziet."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.1",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.3",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.17.1",
       "date": "2026-12-14",
       "major": false,
