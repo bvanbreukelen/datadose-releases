@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.19.0",
+      "date": "2026-12-17",
+      "major": false,
+      "updatesFrom": "2.18.0",
+      "notes": {
+        "en": "**Wards 1, 3 and 4 of R basics are reworked after the second scan of the lessons, and testing with people is easier to set up.** Every task of three or more steps now has Sam's numbered, linked steps and the table's header, copies of Sam's examples and fix-bugs that were not bugs are replaced, claims about the data were checked against R, and Ward 4 has an integration exercise in every lesson (English and Dutch). For a first test series, a coordinator can add anonymous codes without a CSV file, anonymous cohorts give each student a made-up login name, a student can be removed from a cohort in the Admin page, and the Admin menu counts new comments and feedback. `npm test` now also refuses a success message with a failed computed value.",
+        "nl": "**Afdeling 1, 3 en 4 van R-basis zijn herzien na de tweede scan van de lessen, en testen met mensen is makkelijker op te zetten.** Elke taak van drie of meer stappen heeft nu Sams genummerde, gelinkte stappen en de kop van de tabel, kopieën van Sams voorbeelden en fix-bugs die geen bug waren zijn vervangen, beweringen over de data zijn aan R getoetst, en afdeling 4 heeft in elke les een integratie-opdracht (Engels en Nederlands). Voor een eerste testreeks kan een coördinator anonieme codes toevoegen zonder csv-bestand, krijgt elke student in een anoniem cohort een verzonnen loginnaam, kan een student in de beheerpagina uit een cohort worden verwijderd, en telt het beheermenu nieuwe opmerkingen en feedback. `npm test` weigert nu ook een succesbericht met een mislukte berekende waarde."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.18.0",
       "date": "2026-12-15",
       "major": false,
