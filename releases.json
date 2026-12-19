@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.19.1",
+      "date": "2026-12-19",
+      "major": false,
+      "updatesFrom": "2.19.0",
+      "notes": {
+        "en": "**A new exercise card now scrolls fully into view, down to its Run button, and the footer with the Cookies and storage link is back on the lesson page.** Before, the page could stop a little short of the Run button, so the footer had been hidden on lesson pages as a workaround; the cause is fixed and the footer is shown again. This release also holds changes to the tests only.",
+        "nl": "**Een nieuwe opdrachtkaart schuift nu helemaal in beeld, tot en met de Uitvoeren-knop, en de voettekst met de link naar Cookies en opslag staat weer op de lespagina.** Eerder kon de pagina net voor de Uitvoeren-knop stoppen, en daarom was de voettekst op lespagina's verborgen; de oorzaak is verholpen en de voettekst is weer zichtbaar. Deze versie bevat verder alleen wijzigingen aan de tests."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.19.0",
       "date": "2026-12-17",
       "major": false,
