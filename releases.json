@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.20.0",
+      "date": "2026-12-20",
+      "major": false,
+      "updatesFrom": "2.19.1",
+      "notes": {
+        "en": "**Python courses can now be tested and go live on a server.** A new test runner for Python, `runner-python`, tests an uploaded Python course in the same sandbox as the R runner (no network, read-only, its own user, memory and process limits). The two runners take turns, one heavy job at a time. Until Python has package sets of its own, an uploaded Python course may use only the Python packages DataDose ships (pandas, numpy, matplotlib and what the shipped courses use); a course that asks for another is refused with a message that says so. System > Versions shows what each runner has.",
+        "nl": "**Python-cursussen kunnen nu op een server worden getest en live gaan.** Een nieuwe testrunner voor Python, `runner-python`, test een geüploade Python-cursus in dezelfde afgeschermde omgeving als de R-runner (geen netwerk, alleen-lezen, een eigen gebruiker, grenzen aan geheugen en processen). De twee runners komen om de beurt aan de beurt: één zware taak tegelijk. Zolang Python geen eigen pakketsets heeft, mag een geüploade Python-cursus alleen de Python-pakketten gebruiken die DataDose zelf meelevert (pandas, numpy, matplotlib en wat de meegeleverde cursussen gebruiken); een cursus die om een ander pakket vraagt, wordt geweigerd met een bericht dat dat zegt. Systeem > Versies toont wat elke runner heeft."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.19.1",
       "date": "2026-12-19",
       "major": false,
