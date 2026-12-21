@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.21.0",
+      "date": "2026-12-21",
+      "major": false,
+      "updatesFrom": "2.20.0",
+      "notes": {
+        "en": "**Nothing changes for students or staff yet: Python courses now run from a named package set, `python-2026-12`, as R's courses do.** The Python packages DataDose ships are one set (a lock in Pyodide's own format, beside one shared folder of wheels), named in every compiled Python course version, and the browser and the Python runner both load Python from it. The runner checks a course against its set before testing it (the set exists, the same Pyodide version, the course's packages in it, every file as the lock says). This is the first of two releases that give Python package sets; choosing or adding a set comes in the next.",
+        "nl": "**Voor studenten en medewerkers verandert er nog niets: Python-cursussen draaien nu vanuit een benoemde pakketset, `python-2026-12`, zoals de R-cursussen al doen.** De Python-pakketten die DataDose meelevert vormen één set (een lock in Pyodide's eigen formaat, naast één gedeelde map met wheels), die in elke gecompileerde Python-cursusversie genoemd wordt; de browser en de Python-runner laden Python allebei vanuit die set. De runner controleert een cursus tegen haar set voordat hij haar test (de set bestaat, dezelfde Pyodide-versie, de pakketten van de cursus zitten erin, elk bestand klopt met de lock). Dit is de eerste van twee releases voor Python-pakketsets; een set kiezen of toevoegen volgt in de volgende."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.20.0",
       "date": "2026-12-20",
       "major": false,
