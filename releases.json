@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.22.0",
+      "date": "2026-12-22",
+      "major": false,
+      "updatesFrom": "2.21.0",
+      "notes": {
+        "en": "**Python courses can now switch to another package set, and a super admin or an admin can make one with an added Python package, tried on the course before anything switches.** It works as R's sets do: a set is made from the Python packages DataDose already ships plus the one asked for (taken only from Pyodide's own distribution, every file checked against its checksum, the licence read from the package), the course's own tests run against it, and only then does a switch make a new course version. The System page lists the sets per language, and groups them by the ABI of Pyodide they were made for. Updating an installation is safer too: downloads during the image build are tried again when a connection drops, and an update that would ship a Pyodide with another ABI than a set on the server stops first and asks for a typed \"yes\".",
+        "nl": "**Python-cursussen kunnen nu naar een andere pakketset overstappen, en een superbeheerder of beheerder kan er een maken met een extra Python-pakket, dat op de cursus wordt geprobeerd voordat er iets omschakelt.** Het werkt zoals bij de sets van R: een set wordt gemaakt van de Python-pakketten die DataDose al meelevert plus het gevraagde pakket (alleen uit Pyodide's eigen distributie, elk bestand gecontroleerd op zijn checksum, de licentie uit het pakket zelf gelezen); de eigen tests van de cursus draaien ertegen, en pas daarna maakt een omschakeling een nieuwe cursusversie. De Systeempagina toont de sets per taal en gegroepeerd naar de ABI van Pyodide waarvoor ze gemaakt zijn. Bijwerken van een installatie is ook veiliger: downloads tijdens het bouwen van de images worden opnieuw geprobeerd als een verbinding wegvalt, en een update die een Pyodide met een andere ABI zou meebrengen dan een set op de server, stopt eerst en vraagt om een getypte \"yes\"."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.21.0",
       "date": "2026-12-21",
       "major": false,
