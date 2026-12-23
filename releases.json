@@ -2,6 +2,29 @@
   "format": 1,
   "versions": [
     {
+      "version": "2.23.0",
+      "date": "2026-12-23",
+      "major": false,
+      "updatesFrom": "2.22.0",
+      "notes": {
+        "en": "**A security release: containers are hardened, stored secrets are encrypted, logins are logged, and PocketBase and the dependencies are updated.** Every container now runs with a read-only file system, no extra rights and memory limits; the AI services' keys and the certificate secret are stored encrypted; super admins can read an audit log of logins, failed logins, two-step resets and role changes; guessing a student's password is slowed down per account; new passwords need at least 12 characters; and R's lesson tests get more memory. No new features for students.",
+        "nl": "**Een beveiligingsrelease: de containers zijn verder dichtgezet, opgeslagen geheimen zijn versleuteld, inlogpogingen worden vastgelegd, en PocketBase en de afhankelijkheden zijn bijgewerkt.** Elke container draait nu met een alleen-lezen bestandssysteem, zonder extra rechten en met geheugenlimieten; de sleutels van de AI-diensten en het certificaatgeheim worden versleuteld opgeslagen; superbeheerders kunnen een auditlog lezen van inloggen, mislukt inloggen, resets van tweestapsinloggen en rolwijzigingen; raden van het wachtwoord van één account wordt vertraagd; nieuwe wachtwoorden zijn minstens 12 tekens; en de lessentests van R krijgen meer geheugen. Geen nieuwe functies voor studenten."
+      },
+      "breaks": null,
+      "afterUpdate": [],
+      "courses": {
+        "datadose-dev": "2026.12.1",
+        "default-demo": "2026.12.1",
+        "demo-first-look": "2026.12.1",
+        "demo-python": "2026.12.2",
+        "python-dev": "2026.12.1",
+        "python-preview": "2026.12.2",
+        "r-basics": "2026.12.4",
+        "starter-course": "2026.12.2"
+      },
+      "images": null
+    },
+    {
       "version": "2.22.0",
       "date": "2026-12-22",
       "major": false,
